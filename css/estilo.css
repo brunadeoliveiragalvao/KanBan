@@ -1,0 +1,150 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #f8e7ed;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    color: #ad1457;
+}
+
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 400px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+input, textarea, select {
+    width: 95%;
+    padding: 8px;
+    border: 1px solid #e0aabb;
+    border-radius: 4px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    background-color: #d81b60;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 9px 14px;
+    margin-top: 12px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ad1457;
+}
+
+.oculto {
+    display: none;
+}
+
+.instrucao {
+    font-size: 14px;
+    color: #6b5260;
+}
+
+.quadro {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.coluna {
+    background-color: #f8bbd0;
+    width: 300px;
+    min-height: 180px;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.coluna h3 {
+    margin-top: 5px;
+}
+
+.lista-tarefas {
+    min-height: 120px;
+}
+
+.cartao {
+    background-color: white;
+    border-left: 5px solid #d81b60;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px 0;
+    text-align: left;
+    cursor: grab;
+}
+
+.cartao:active {
+    cursor: grabbing;
+}
+
+.cartao p {
+    font-size: 13px;
+}
+
+.prioridade-alta {
+    border-left-color: #c62828;
+}
+
+.prioridade-media {
+    border-left-color: #ef9a00;
+}
+
+.prioridade-baixa {
+    border-left-color: #388e3c;
+}
+
+.acoes button {
+    margin-right: 5px;
+    padding: 6px 9px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.sortable-ghost {
+    opacity: 0.4;
+    background-color: #f3b4cd;
+}
+
+.grafico {
+    background-color: white;
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.grafico canvas {
+    max-height: 300px;
+}
+
+@media (max-width: 700px) {
+    .quadro {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .coluna {
+        width: min(90%, 400px);
+    }
+}

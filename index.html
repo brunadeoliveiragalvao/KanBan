@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.6/Sortable.min.js"></script>
+</head>
+<body>
+    <h1>💖 Kanban 💖</h1>
+
+    <form id="formTarefa">
+        <h2 id="tituloFormulario">Tarefa - Cadastro</h2>
+
+        <label for="titulo">Título:</label>
+        <input type="text" id="titulo" required>
+
+        <label for="descricao">Descrição:</label>
+        <textarea id="descricao" required></textarea>
+
+        <label for="prioridade">Prioridade:</label>
+        <select id="prioridade" required>
+            <option value="">Selecione</option>
+            <option value="Baixa">Baixa</option>
+            <option value="Média">Média</option>
+            <option value="Alta">Alta</option>
+        </select>
+
+        <label for="prazo">Prazo:</label>
+        <input type="date" id="prazo" required>
+
+        <button type="submit" id="botaoSalvar">Cadastrar</button>
+        <button type="button" id="botaoCancelar" class="oculto">Cancelar</button>
+    </form>
+
+    <h2>Quadro de Tarefas</h2>
+    <p class="instrucao">Arraste os cartões de uma coluna para outra ou utilize o botão Mover para organizar as tarefas conforme seu status!</p>
+    <p class="instrucao">Poderá também editar as já cadastradas bem como também excluir alguma caso necessário!</p>
+
+    <div class="quadro">
+        <section class="coluna">
+            <h3>A fazer (<span id="contador-fazer">0</span>)</h3>
+            <div id="lista-fazer" class="lista-tarefas"></div>
+        </section>
+
+        <section class="coluna">
+            <h3>Em andamento (<span id="contador-andamento">0</span>)</h3>
+            <div id="lista-andamento" class="lista-tarefas"></div>
+        </section>
+
+        <section class="coluna">
+            <h3>Concluídas (<span id="contador-concluidas">0</span>)</h3>
+            <div id="lista-concluidas" class="lista-tarefas"></div>
+        </section>
+    </div>
+
+    <section class="grafico">
+        <h2>Gráfico de Distribuição das Tarefas</h2>
+        <canvas id="graficoKanban"></canvas>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
